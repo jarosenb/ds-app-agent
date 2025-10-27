@@ -1,0 +1,16 @@
+[project]
+name = "ds-app-agent-marimo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "marimo[recommended]>=0.17.2",
+    "nest-asyncio>=1.6.0",
+    "openai>=2.6.1",
+    "pydantic>=2.12.3",
+    "pydantic-ai>=1.6.0",
+]
+
+[tool.marimo.runtime]
+dotenv = [".env"]
